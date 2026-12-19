@@ -28,8 +28,8 @@ An academic project from the Kinetics and Reactor Design course, investigating t
 3. Inspect or solve the time-dependent study and examine concentration, flux and deformation fields.
 4. Evaluate cumulative release versus time and whether the release rate is approximately constant over the interval of interest.
 
-## Scope and limitations
+## Model scope
 
-The zero-order release profile is a modeling objective; the repository does not establish clinical efficacy, safety or experimental validation. Results depend on the material parameters, boundary conditions and model assumptions.
+A coupled finite-element framework for investigating zero-order release. Predictions depend on material properties and boundary conditions; experimental and clinical validation remain outside the scope.
 
 **Tools:** COMSOL Multiphysics · FEM · Drug Delivery · Mass Transfer · Porous Media · Solid Mechanics
