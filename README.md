@@ -30,6 +30,6 @@ An academic project from the Kinetics and Reactor Design course, investigating t
 
 ## Scope and limitations
 
-The zero-order release profile is a modeling objective; the repository does not establish clinical efficacy, safety or experimental validation. Results depend on the material parameters, boundary conditions and model assumptions. The models have not been independently re-run for this documentation update.
+The zero-order release profile is a modeling objective; the repository does not establish clinical efficacy, safety or experimental validation. Results depend on the material parameters, boundary conditions and model assumptions.
 
 **Tools:** COMSOL Multiphysics · FEM · Drug Delivery · Mass Transfer · Porous Media · Solid Mechanics
